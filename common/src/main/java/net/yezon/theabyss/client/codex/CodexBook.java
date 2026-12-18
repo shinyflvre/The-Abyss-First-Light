@@ -83,11 +83,11 @@ public final class CodexBook {
         ResourceManager resources = Minecraft.getInstance().getResourceManager();
         JsonObject book = read(resources, Identifier.fromNamespaceAndPath(TheabyssMod.MODID, "codex/book.json"));
         String lang = Minecraft.getInstance().getLanguageManager().getSelected();
-        Map<String, JsonObject> categoryJson = files(resources, "codex/" + lang + "/categories");
-        Map<String, JsonObject> entryJson = files(resources, "codex/" + lang + "/entries");
-        if (categoryJson.isEmpty()) {
-            categoryJson = files(resources, "codex/en_us/categories");
-            entryJson = files(resources, "codex/en_us/entries");
+        Map<String, JsonObject> categoryJson = files(resources, "codex/en_us/categories");
+        Map<String, JsonObject> entryJson = files(resources, "codex/en_us/entries");
+        if (!"en_us".equals(lang)) {
+            categoryJson.putAll(files(resources, "codex/" + lang + "/categories"));
+            entryJson.putAll(files(resources, "codex/" + lang + "/entries"));
         }
         boolean lores = net.yezon.theabyss.configuration.ConfigConfiguration.loresEnabled();
         Map<String, List<Entry>> byCategory = new LinkedHashMap<>();
@@ -104,8 +104,10 @@ public final class CodexBook {
                 }
             }
             String category = o.get("category").getAsString();
+            String key = e.getKey();
+            String entryId = key.substring(key.lastIndexOf('/') + 1);
             byCategory.computeIfAbsent(category, k -> new ArrayList<>())
-                .add(new Entry(e.getKey(), o.get("name").getAsString(), text(o, "icon", "minecraft:book"), category,
+                .add(new Entry(entryId, o.get("name").getAsString(), text(o, "icon", "minecraft:book"), category,
                     o.has("order") ? o.get("order").getAsInt() : 0, pages, o.has("chronicle") ? o.get("chronicle").getAsInt() : 0));
         }
         List<Category> categories = new ArrayList<>();
@@ -125,12 +127,15 @@ public final class CodexBook {
 
     private static Map<String, JsonObject> files(ResourceManager resources, String folder) {
         Map<String, JsonObject> out = new LinkedHashMap<>();
+        String prefix = folder + "/";
         for (Map.Entry<Identifier, Resource> e : resources.listResources(folder, id -> id.getPath().endsWith(".json")).entrySet()) {
             if (!TheabyssMod.MODID.equals(e.getKey().getNamespace())) {
                 continue;
             }
             String path = e.getKey().getPath();
-            String id = path.substring(path.lastIndexOf('/') + 1, path.length() - ".json".length());
+            String id = path.startsWith(prefix)
+                ? path.substring(prefix.length(), path.length() - ".json".length())
+                : path.substring(path.lastIndexOf('/') + 1, path.length() - ".json".length());
             try (Reader reader = e.getValue().openAsReader()) {
                 out.put(id, JsonParser.parseReader(reader).getAsJsonObject());
             } catch (Exception ex) {

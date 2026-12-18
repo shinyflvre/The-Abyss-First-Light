@@ -199,7 +199,7 @@ public final class AbyssTooltip {
         List<String> rows = wrap(name + ": " + text, WIDTH);
         for (int i = 0; i < rows.size(); i++) {
             String row = rows.get(i);
-            if (i == 0) {
+            if (i == 0 && row.startsWith(name)) {
                 tooltip.accept(Component.literal(name).withStyle(NAME).append(Component.literal(row.substring(name.length())).withStyle(TEXT)));
             } else {
                 tooltip.accept(Component.literal(row).withStyle(TEXT));
@@ -207,18 +207,84 @@ public final class AbyssTooltip {
         }
     }
 
+    private static boolean isWide(char c) {
+        return c >= 0x1100 && (c <= 0x115F || c == 0x2329 || c == 0x232A
+            || (c >= 0x2E80 && c <= 0xA4CF && c != 0x303F)
+            || (c >= 0xAC00 && c <= 0xD7A3)
+            || (c >= 0xF900 && c <= 0xFAFF)
+            || (c >= 0xFE10 && c <= 0xFE19)
+            || (c >= 0xFE30 && c <= 0xFE6F)
+            || (c >= 0xFF00 && c <= 0xFF60)
+            || (c >= 0xFFE0 && c <= 0xFFE6))
+            || (c >= 0x2014 && c <= 0x2026);
+    }
+
+    private static boolean isClosingPunct(char c) {
+        return "，。、；：！？）》】”’,.!?;:)]}".indexOf(c) >= 0;
+    }
+
+    private static int visualWidth(String s) {
+        int w = 0;
+        for (int i = 0; i < s.length(); i++) {
+            w += isWide(s.charAt(i)) ? 2 : 1;
+        }
+        return w;
+    }
+
     private static List<String> wrap(String text, int width) {
         List<String> rows = new java.util.ArrayList<>();
+        if (text.isEmpty()) {
+            return rows;
+        }
+        List<String> tokens = new java.util.ArrayList<>();
+        List<Boolean> spaceBefore = new java.util.ArrayList<>();
+        boolean pendingSpace = false;
+        int i = 0;
+        while (i < text.length()) {
+            char c = text.charAt(i);
+            if (c == ' ') {
+                pendingSpace = true;
+                i++;
+                continue;
+            }
+            if (isWide(c)) {
+                int end = i + 1;
+                while (end < text.length() && isClosingPunct(text.charAt(end))) {
+                    end++;
+                }
+                tokens.add(text.substring(i, end));
+                spaceBefore.add(pendingSpace);
+                pendingSpace = false;
+                i = end;
+            } else {
+                int end = i + 1;
+                while (end < text.length() && text.charAt(end) != ' ' && !isWide(text.charAt(end))) {
+                    end++;
+                }
+                tokens.add(text.substring(i, end));
+                spaceBefore.add(pendingSpace);
+                pendingSpace = false;
+                i = end;
+            }
+        }
         StringBuilder row = new StringBuilder();
-        for (String word : text.split(" ")) {
-            if (row.length() > 0 && row.length() + 1 + word.length() > width) {
+        int rowWidth = 0;
+        for (int t = 0; t < tokens.size(); t++) {
+            String token = tokens.get(t);
+            int tokenWidth = visualWidth(token);
+            int spaceWidth = rowWidth > 0 && spaceBefore.get(t) ? 1 : 0;
+            if (rowWidth > 0 && rowWidth + spaceWidth + tokenWidth > width) {
                 rows.add(row.toString());
                 row.setLength(0);
+                rowWidth = 0;
+                spaceWidth = 0;
             }
-            if (row.length() > 0) {
+            if (spaceWidth > 0) {
                 row.append(' ');
+                rowWidth += 1;
             }
-            row.append(word);
+            row.append(token);
+            rowWidth += tokenWidth;
         }
         if (row.length() > 0) {
             rows.add(row.toString());

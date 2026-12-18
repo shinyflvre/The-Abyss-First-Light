@@ -317,17 +317,11 @@ public final class DialogueClient {
 
     private static List<String> wrap(Font font, String text, int width) {
         List<String> out = new ArrayList<>();
-        StringBuilder line = new StringBuilder();
-        for (String word : text.split(" ")) {
-            String test = line.isEmpty() ? word : line + " " + word;
-            if (font.width(test) > width && !line.isEmpty()) {
-                out.add(line.toString());
-                line = new StringBuilder(word);
-            } else {
-                line = new StringBuilder(test);
-            }
+        font.getSplitter().splitLines(text, Math.max(1, width), net.minecraft.network.chat.Style.EMPTY, true,
+            (style, start, end) -> out.add(text.substring(start, end)));
+        if (out.isEmpty()) {
+            out.add("");
         }
-        out.add(line.toString());
         return out;
     }
 
@@ -391,7 +385,7 @@ public final class DialogueClient {
                 break;
             }
             graphics.text(font, row.substring(0, Math.min(row.length(), left)), x + PAD_X, ty, TEXT_COLOUR, true);
-            left -= row.length() + 1;
+            left -= row.length();
             ty += LINE_H;
         }
         if (choosing()) {

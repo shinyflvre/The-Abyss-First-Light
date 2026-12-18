@@ -47,3 +47,177 @@ tasks.register('writeCompileClasspath') {
         out.get().asFile.text = cp.files.collect { it.absolutePath }.join('\n')
     }
 }
+
+tasks.register('checkLocalization') {
+    group = 'verification'
+    description = 'Validates localization files (lang, codex, chronicle subtitles) against en_us.'
+    def assetsDir = layout.projectDirectory.dir('src/main/resources/assets/theabyss')
+    inputs.dir(assetsDir)
+    doLast {
+        def root = assetsDir.asFile
+        def slurper = new groovy.json.JsonSlurper()
+        def parseJson = { File f, List<String> errs ->
+            try {
+                return slurper.parseText(f.getText('UTF-8'))
+            } catch (Exception ex) {
+                errs << "Invalid JSON in ${root.toPath().relativize(f.toPath())}: ${ex.message}"
+                return null
+            }
+        }
+
+        List<String> errors = []
+        Set<String> checkedLocales = new LinkedHashSet<>()
+        def placeholderPattern = ~/%(?:\d+\$)?[sdif%]/
+
+        // 1. Validate lang/*.json
+        def langDir = new File(root, 'lang')
+        def enLangFile = new File(langDir, 'en_us.json')
+        def enLang = parseJson(enLangFile, errors)
+        if (!(enLang instanceof Map)) {
+            throw new GradleException('lang/en_us.json must be a JSON object')
+        }
+        (langDir.listFiles() ?: [] as File[]).findAll { it.file && it.name.endsWith('.json') && it.name != 'en_us.json' }
+            .sort { it.name }.each { File f ->
+                def locale = f.name[0..<-5]
+                checkedLocales << locale
+                def loc = parseJson(f, errors)
+                if (!(loc instanceof Map)) {
+                    errors << "lang/${f.name}: root must be a JSON object"
+                    return
+                }
+                def missing = (enLang.keySet() - loc.keySet()).size()
+                if (missing > 0) {
+                    logger.lifecycle("checkLocalization: lang/${f.name} is missing ${missing} key(s) from en_us.json (will fall back at runtime)")
+                }
+                loc.each { k, v ->
+                    if (!enLang.containsKey(k)) {
+                        errors << "lang/${f.name}: unknown key '${k}' not in en_us.json"
+                    } else if (!(v instanceof String)) {
+                        errors << "lang/${f.name}: value for '${k}' must be a string"
+                    } else {
+                        def ep = (enLang[k].toString() =~ placeholderPattern).collect { it }.sort()
+                        def zp = (v.toString() =~ placeholderPattern).collect { it }.sort()
+                        if (ep != zp) {
+                            errors << "lang/${f.name}: placeholder mismatch for '${k}': en_us=${ep} vs ${locale}=${zp}"
+                        }
+                    }
+                }
+            }
+
+        // 2. Validate codex/<locale>/**/*.json
+        def codexDir = new File(root, 'codex')
+        def enCodexDir = new File(codexDir, 'en_us')
+        def protectedKeys = [
+            'category', 'chronicle', 'icon', 'order', 'type', 'block', 'border',
+            'count', 'energy', 'grid', 'image', 'inputs', 'item', 'mapping',
+            'pattern', 'recipe', 'result', 'somnium'
+        ]
+        Map<String, Object> enCodex = [:]
+        enCodexDir.eachFileRecurse(groovy.io.FileType.FILES) { File f ->
+            if (f.name.endsWith('.json')) {
+                def rel = enCodexDir.toPath().relativize(f.toPath()).toString().replace('\\', '/')
+                enCodex[rel] = parseJson(f, errors)
+            }
+        }
+        (codexDir.listFiles() ?: [] as File[]).findAll { it.directory && it.name != 'en_us' }
+            .sort { it.name }.each { File locDir ->
+                checkedLocales << locDir.name
+                locDir.eachFileRecurse(groovy.io.FileType.FILES) { File f ->
+                    if (!f.name.endsWith('.json')) {
+                        return
+                    }
+                    def rel = locDir.toPath().relativize(f.toPath()).toString().replace('\\', '/')
+                    if (!enCodex.containsKey(rel)) {
+                        errors << "codex/${locDir.name}/${rel}: stray file not present in codex/en_us"
+                        return
+                    }
+                    def eo = enCodex[rel]
+                    def zo = parseJson(f, errors)
+                    if (!(eo instanceof Map) || !(zo instanceof Map)) {
+                        if (zo != null) {
+                            errors << "codex/${locDir.name}/${rel}: root must be a JSON object"
+                        }
+                        return
+                    }
+                    protectedKeys.each { pk ->
+                        if (eo[pk] != zo[pk]) {
+                            errors << "codex/${locDir.name}/${rel}: protected key '${pk}' modified (expected ${eo[pk]}, got ${zo[pk]})"
+                        }
+                    }
+                    if (eo.pages instanceof List) {
+                        if (!(zo.pages instanceof List) || zo.pages.size() != eo.pages.size()) {
+                            errors << "codex/${locDir.name}/${rel}: pages count mismatch (expected ${eo.pages.size()})"
+                        } else {
+                            eo.pages.eachWithIndex { epg, idx ->
+                                def zpg = zo.pages[idx]
+                                if (epg instanceof Map && zpg instanceof Map) {
+                                    protectedKeys.each { pk ->
+                                        if (epg[pk] != zpg[pk]) {
+                                            errors << "codex/${locDir.name}/${rel}: page[${idx}].${pk} modified"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+        // 3. Validate chronicle/<locale>/subtitles.json
+        def chronicleDir = new File(root, 'chronicle')
+        def enSubsFile = new File(chronicleDir, 'en_us/subtitles.json')
+        def enSubs = parseJson(enSubsFile, errors)
+        if (!(enSubs instanceof Map)) {
+            throw new GradleException('chronicle/en_us/subtitles.json must be a JSON object')
+        }
+        (chronicleDir.listFiles() ?: [] as File[]).findAll { it.directory && it.name != 'en_us' }
+            .sort { it.name }.each { File locDir ->
+                def subFile = new File(locDir, 'subtitles.json')
+                if (!subFile.exists()) {
+                    return
+                }
+                checkedLocales << locDir.name
+                def subs = parseJson(subFile, errors)
+                if (!(subs instanceof Map)) {
+                    errors << "chronicle/${locDir.name}/subtitles.json: root must be a JSON object"
+                    return
+                }
+                subs.each { pageKey, cues ->
+                    if (!enSubs.containsKey(pageKey)) {
+                        errors << "chronicle/${locDir.name}/subtitles.json: unknown key '${pageKey}'"
+                        return
+                    }
+                    def enCues = enSubs[pageKey]
+                    if (!(cues instanceof List) || !(enCues instanceof List) || cues.size() != enCues.size()) {
+                        errors << "chronicle/${locDir.name}/subtitles.json: '${pageKey}' cue count mismatch"
+                        return
+                    }
+                    enCues.eachWithIndex { ec, idx ->
+                        def zc = cues[idx]
+                        if (!(zc instanceof Map)) {
+                            errors << "chronicle/${locDir.name}/subtitles.json: '${pageKey}[${idx}]' must be an object"
+                            return
+                        }
+                        if (!(ec.start instanceof Number) || !(zc.start instanceof Number) ||
+                                Double.compare(ec.start.doubleValue(), zc.start.doubleValue()) != 0 ||
+                                !(ec.end instanceof Number) || !(zc.end instanceof Number) ||
+                                Double.compare(ec.end.doubleValue(), zc.end.doubleValue()) != 0) {
+                            errors << "chronicle/${locDir.name}/subtitles.json: '${pageKey}[${idx}]' timing modified"
+                        }
+                        if (!(zc.text instanceof String) || zc.text.trim().isEmpty()) {
+                            errors << "chronicle/${locDir.name}/subtitles.json: '${pageKey}[${idx}].text' must be a non-empty string"
+                        }
+                    }
+                }
+            }
+
+        if (!errors.isEmpty()) {
+            throw new GradleException("Localization check failed with ${errors.size()} error(s):\n - " + errors.join('\n - '))
+        }
+        logger.lifecycle("checkLocalization: validated locales ${checkedLocales.isEmpty() ? ['(en_us baseline only)'] : checkedLocales} (0 errors)")
+    }
+}
+
+tasks.named('check') {
+    dependsOn(checkLocalization)
+}

@@ -46,22 +46,33 @@ public final class ChronicleSubtitles {
     }
 
     private static List<Cue> load(String key) {
-        List<Cue> out = new ArrayList<>();
+        net.minecraft.server.packs.resources.ResourceManager resources = Minecraft.getInstance().getResourceManager();
         String lang = Minecraft.getInstance().getLanguageManager().getSelected();
-        Identifier file = Identifier.fromNamespaceAndPath(TheabyssMod.MODID, "chronicle/" + lang + "/subtitles.json");
-        if (Minecraft.getInstance().getResourceManager().getResource(file).isEmpty()) {
-            file = Identifier.fromNamespaceAndPath(TheabyssMod.MODID, "chronicle/" + FALLBACK + "/subtitles.json");
+        if (!FALLBACK.equals(lang)) {
+            List<Cue> localized = loadFrom(resources, lang, key);
+            if (!localized.isEmpty()) {
+                return localized;
+            }
         }
-        try (Reader reader = Minecraft.getInstance().getResourceManager().openAsReader(file)) {
+        return loadFrom(resources, FALLBACK, key);
+    }
+
+    private static List<Cue> loadFrom(net.minecraft.server.packs.resources.ResourceManager resources, String lang, String key) {
+        List<Cue> out = new ArrayList<>();
+        Identifier file = Identifier.fromNamespaceAndPath(TheabyssMod.MODID, "chronicle/" + lang + "/subtitles.json");
+        if (resources.getResource(file).isEmpty()) {
+            return out;
+        }
+        try (Reader reader = resources.openAsReader(file)) {
             JsonObject root = JsonParser.parseReader(reader).getAsJsonObject();
-            if (root.has(key)) {
+            if (root.has(key) && root.get(key).isJsonArray()) {
                 for (JsonElement e : root.getAsJsonArray(key)) {
                     JsonObject o = e.getAsJsonObject();
                     out.add(new Cue(o.get("start").getAsDouble(), o.get("end").getAsDouble(), o.get("text").getAsString()));
                 }
             }
         } catch (Exception e) {
-            TheabyssMod.LOGGER.warn("Could not read chronicle subtitles", e);
+            TheabyssMod.LOGGER.warn("Could not read chronicle subtitles from {}", file, e);
         }
         return out;
     }
