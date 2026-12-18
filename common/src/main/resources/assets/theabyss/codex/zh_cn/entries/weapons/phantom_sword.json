@@ -1,0 +1,33 @@
+{
+  "name": "幻影剑",
+  "icon": "theabyss:phantom_sword",
+  "category": "weapons",
+  "order": 6,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:phantom_sword",
+      "title": "幻影剑",
+      "text": "这把幽灵之刃束缚着幻影的灵魂，造成 10 点攻击伤害，攻击速度为 1.8，可使用 2512 次。但它的故事并未就此结束：幻影剑还是强大的虚穹剑的基底。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:phantom_sword_rcp",
+      "title": "配方",
+      "text": "顶部一块幻影锭，中间一块，两侧各一个幻影之魂，下方一根木棍。",
+      "grid": [
+        "",
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_soul_item",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_soul_item",
+        "",
+        "#c:rods/wooden",
+        ""
+      ],
+      "result": "theabyss:phantom_sword",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "诺萨杰护符",
+  "icon": "theabyss:amuled_of_nosaj",
+  "category": "magic_items",
+  "order": 7,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:amuled_of_nosaj",
+      "title": "诺萨杰护符",
+      "text": "将诺萨杰的祝福随身携带。只要这枚护符位于你物品栏的任意位置，它就会为你披上抗性、火焰抗性、水下呼吸与急迫。祝福会不断自我更新，因此只要你带着护符，就能一直受到保护。"
+    }
+  ]
+}

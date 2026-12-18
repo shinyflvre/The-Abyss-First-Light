@@ -1,0 +1,92 @@
+{
+  "name": "幻影盔甲",
+  "icon": "theabyss:phantom_armor_chestplate",
+  "category": "armors",
+  "order": 5,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:phantom_armor_chestplate",
+      "title": "幻影盔甲",
+      "text": "这套幽灵般的盔甲由陨落幻影的灵魂编织而成，为穿戴者带来好运。头盔提供 4 点护甲，胸甲 8 点，护腿 6 点，靴子 5 点，全套共 23 点护甲。每件另有 4.0 韧性和 20% 的击退抗性。"
+    },
+    {
+      "type": "text",
+      "title": "能力",
+      "text": "幸运眷顾勇者！穿着幻影胸甲时你将获得幸运效果，让你找到的宝藏更加丰厚。幻影套装也是传说级虚穹盔甲的基础。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:phantom_helmet_rcp",
+      "title": "头盔",
+      "text": "幻影锭由铁锭和幻影精粹合成。",
+      "grid": [
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:phantom_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:phantom_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot"
+      ],
+      "result": "theabyss:phantom_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:phantom_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot"
+      ],
+      "result": "theabyss:phantom_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:phantom_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot",
+        "theabyss:phantom_ingot",
+        "",
+        "theabyss:phantom_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:phantom_armor_boots",
+      "count": 1
+    }
+  ]
+}

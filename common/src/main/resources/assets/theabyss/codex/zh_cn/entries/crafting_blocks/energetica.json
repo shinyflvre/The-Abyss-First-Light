@@ -1,0 +1,81 @@
+{
+  "name": "深渊充能柱",
+  "icon": "theabyss:abyssal_energetica",
+  "category": "crafting_blocks",
+  "order": 1,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:abyssal_energetica",
+      "title": "深渊充能柱",
+      "text": "奥术工作台无法独自运转。它从四根深渊充能柱中汲取力量。在工作台的每个斜角各放一根，距离两格且处于同一高度。"
+    },
+    {
+      "type": "multiblock",
+      "title": "搭建",
+      "pattern": [
+        [
+          "GGGGG",
+          "GGGGG",
+          "GGGGG",
+          "GGGGG",
+          "GGGGG"
+        ],
+        [
+          "P...P",
+          ".....",
+          "..A..",
+          ".....",
+          "P...P"
+        ]
+      ],
+      "mapping": {
+        "G": "minecraft:grass_block",
+        "A": "theabyss:arcane_workbench",
+        "P": "theabyss:abyssal_energetica"
+      },
+      "text": "工作台放在中间，每个斜角各放一根深渊充能柱，距离两格且处于同一高度。"
+    },
+    {
+      "type": "text",
+      "title": "充能",
+      "text": "用洛兰能量（八朵洛兰环绕一颗幻核晶，配方见下）右键柱子，将其放入凹槽中，它会在那里悬浮并缓缓旋转。当四根柱子都持有能量后，光带会流入工作台，它便可以合成物品了。能量只是借出：永远不会被消耗，用空手即可取出。"
+    },
+    {
+      "type": "crafting",
+      "title": "深渊充能柱",
+      "recipe": "theabyss:abyssal_energetica",
+      "grid": [
+        "theabyss:stone_brick_chiseled",
+        "theabyss:loran",
+        "theabyss:stone_brick_chiseled",
+        "",
+        "theabyss:stone_brick_pillar",
+        "",
+        "theabyss:stone_brick_chiseled",
+        "theabyss:stone_brick_pillar",
+        "theabyss:stone_brick_chiseled"
+      ],
+      "result": "theabyss:abyssal_energetica",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "title": "洛兰能量",
+      "recipe": "theabyss:loran_energy_rcp",
+      "grid": [
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:incorythe_gem",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran"
+      ],
+      "result": "theabyss:loran_energy",
+      "count": 1
+    }
+  ]
+}

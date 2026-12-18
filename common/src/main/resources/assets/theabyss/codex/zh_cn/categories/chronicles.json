@@ -1,0 +1,6 @@
+{
+  "name": "深渊手记",
+  "description": "一本会自己书写的日志。它的书页会随着你在深渊中的经历而浮现，每一页都值得读上两遍。",
+  "icon": "minecraft:writable_book",
+  "order": 7
+}

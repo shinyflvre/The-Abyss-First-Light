@@ -1,0 +1,87 @@
+{
+  "name": "骨质盔甲",
+  "icon": "theabyss:bone_armor_chestplate",
+  "category": "armors",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:bone_armor_chestplate",
+      "title": "骨质盔甲",
+      "text": "这套坚固的盔甲由强大的泰坦骨骼锻造而成，是你真正踏入深渊的第一步。每件提供 4 点护甲值，全套共 16 点护甲，每件另有 2.0 韧性和 10% 的击退抗性。你甚至可能看到躁动不安的灵魂守卫从头到脚穿着它。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:bone_helmet_rcp",
+      "title": "头盔",
+      "text": "每个泰坦骨骼由九个破碎的泰坦骨骼合成。",
+      "grid": [
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:bone_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:bone_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone"
+      ],
+      "result": "theabyss:bone_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:bone_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone"
+      ],
+      "result": "theabyss:bone_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:bone_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone",
+        "theabyss:fixed_bone",
+        "",
+        "theabyss:fixed_bone",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:bone_armor_boots",
+      "count": 1
+    }
+  ]
+}

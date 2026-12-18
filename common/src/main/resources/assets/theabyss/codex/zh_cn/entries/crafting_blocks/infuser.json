@@ -1,0 +1,62 @@
+{
+  "name": "梦能灌注器",
+  "icon": "theabyss:somnium_infuser",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium_infuser",
+      "title": "梦能灌注器",
+      "text": "梦能灌注器是一件魔法装置，它能将梦能的力量注入混合物中，而梦能是一种宝贵的能源。借助灌注器，你可以制作出增强梦能再生能力、提升引导效率，甚至能保护你免受恐惧侵扰的药水。它就像酿造台，只不过酿出的药水更有劲！"
+    },
+    {
+      "type": "text",
+      "text": "谁知道还有哪些药水能被灌注梦能，从而获得难以置信的强力效果呢？"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:somnium_infuser",
+      "title": "梦能灌注器",
+      "text": "要制作梦能灌注器，你需要试管和试管头。"
+    },
+    {
+      "type": "crafting",
+      "title": "梦能灌注器",
+      "result": "theabyss:test_tube_head",
+      "count": 1,
+      "grid": [
+        "theabyss:cobble_stone",
+        "",
+        "",
+        "theabyss:bottle_of_somnium",
+        "",
+        "",
+        "minecraft:glass_bottle",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "text",
+      "text": "集齐两种材料后，你现在就可以制作梦能灌注器了！"
+    },
+    {
+      "type": "crafting",
+      "title": "梦能灌注器",
+      "result": "theabyss:somnium_infuser",
+      "count": 1,
+      "grid": [
+        "",
+        "theabyss:test_tube_head",
+        "",
+        "theabyss:test_tube",
+        "theabyss:cobble_stone",
+        "theabyss:test_tube",
+        "theabyss:cobble_stone",
+        "theabyss:cobble_stone",
+        "theabyss:cobble_stone"
+      ]
+    }
+  ]
+}

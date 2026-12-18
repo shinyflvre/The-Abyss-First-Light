@@ -1,0 +1,32 @@
+{
+  "name": "深渊图腾",
+  "icon": "theabyss:totem_of_abyss",
+  "category": "magic_items",
+  "order": 1,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:totem_of_abyss",
+      "title": "深渊图腾",
+      "text": "深渊图腾是以洛兰之力重铸的图腾。当致命一击将要终结你的生命时，它会代替你破碎，取消你的死亡并完全恢复你的生命值。与普通图腾不同，它无需握在手中，只要在物品栏内任意位置就能守护你。请小心：如果你同时携带多个不同的深渊图腾，它们会在同一时刻全部破碎。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:totem_of_abyss_rcp",
+      "title": "配方",
+      "grid": [
+        "theabyss:loran_ingot",
+        "theabyss:loran",
+        "theabyss:loran_ingot",
+        "",
+        "minecraft:totem_of_undying",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:totem_of_abyss",
+      "count": 1
+    }
+  ]
+}

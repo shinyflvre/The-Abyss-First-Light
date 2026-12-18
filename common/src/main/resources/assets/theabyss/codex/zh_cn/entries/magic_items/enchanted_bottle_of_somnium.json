@@ -1,0 +1,14 @@
+{
+  "name": "附魔梦能瓶",
+  "icon": "theabyss:enchanted_bottle_of_somnium",
+  "category": "magic_items",
+  "order": 10,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:enchanted_bottle_of_somnium",
+      "title": "附魔梦能瓶",
+      "text": "这只发光的瓶中装着比普通梦能瓶浓烈得多的药剂。饮下它可立即恢复 50 点梦能。如果你的梦能已经高于 81，这瓶药剂便不会产生效果。它还能恢复 4 点饱食度，即使你不饿也可以饮用，并且可以堆叠至 16 个。"
+    }
+  ]
+}

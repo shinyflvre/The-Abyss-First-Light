@@ -1,0 +1,19 @@
+{
+  "name": "幻影之魂",
+  "icon": "theabyss:phantom_soul_item",
+  "category": "magic_items",
+  "order": 15,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:phantom_soul_item",
+      "title": "幻影之魂",
+      "text": "一头幻影躁动不安的灵魂。只要你携带它，它的魂灵就会缠着你，并赋予你霉运。尽管如此，它仍是制作幻影精华、幻影灯笼、幻影之剑与梦能使用强化的珍贵材料。"
+    },
+    {
+      "type": "text",
+      "title": "获取方式",
+      "text": "每头幻影被击杀时都会掉落一个幻影之魂。幻影出没于深渊的幻影地穴。"
+    }
+  ]
+}

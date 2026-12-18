@@ -1,0 +1,38 @@
+{
+  "name": "炽炎晶剑",
+  "icon": "theabyss:ignisithe_sword",
+  "category": "weapons",
+  "order": 4,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ignisithe_sword",
+      "title": "炽炎晶剑",
+      "text": "用这把烈焰之刃驾驭炽炎晶宝石的燃烧之心。它造成 8.5 点攻击伤害，攻击速度迅捷，为 2.0，可使用 1024 次。晴空之下，每次命中都会点燃你的敌人 15 秒。深渊的守卫正是信赖这把剑来守护他们的家园。"
+    },
+    {
+      "type": "text",
+      "title": "风暴一击",
+      "text": "这把剑的火焰无惧雨水。下雨时，每次命中都有 30% 的几率向目标召唤一道闪电。被击中的生物会燃烧 15 秒，附加缓慢 II 持续 10 秒，并被诅咒上厄运 II 持续 22 秒。等待风暴，把天气变成你的武器！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:ignisithe_sword_rcp",
+      "title": "配方",
+      "text": "顶部一块炽炎晶宝石，中间一块，两侧各一枚灵能粒，下方一根木棍。",
+      "grid": [
+        "",
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:anima_nugget",
+        "theabyss:ignisithe_gem",
+        "theabyss:anima_nugget",
+        "",
+        "#c:rods/wooden",
+        ""
+      ],
+      "result": "theabyss:ignisithe_sword",
+      "count": 1
+    }
+  ]
+}

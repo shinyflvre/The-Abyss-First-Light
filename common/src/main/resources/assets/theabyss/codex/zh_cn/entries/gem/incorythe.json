@@ -1,0 +1,20 @@
+{
+  "name": "幻核晶",
+  "icon": "theabyss:incorythe_gem",
+  "category": "gem",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:incorythe_gem",
+      "title": "幻核晶",
+      "text": "幻核晶在任何生物群系中都能找到，但它们是你能找到的最稀有的矿石，生成高度为 4 至 12。使用幻核晶可以制作武器、护甲以及其他物品。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:incorythe_ore",
+      "title": "幻核晶",
+      "text": "幻核晶矿石。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "幻核晶 MKII",
+  "icon": "theabyss:incorythe_sword_mkii",
+  "category": "weapons",
+  "order": 9,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:incorythe_sword_mkii",
+      "title": "幻核晶 MKII",
+      "text": "对幻核晶 MKI 还不满意？用幻核晶宝石和钻石环绕它，即可锻造幻核晶 MKII。这把精炼之刃造成 14.5 点攻击伤害，攻击速度高达 2.2，并保留了前代 3512 次的耐久。少有剑刃能如此又快又狠。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_sword_mkii_rcp",
+      "title": "配方",
+      "text": "中央放置一把幻核晶 MKI，两侧放钻石，四角放幻核晶宝石。",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "minecraft:diamond",
+        "theabyss:incorythe_gem",
+        "minecraft:diamond",
+        "theabyss:incorythe_sword",
+        "minecraft:diamond",
+        "theabyss:incorythe_gem",
+        "minecraft:diamond",
+        "theabyss:incorythe_gem"
+      ],
+      "result": "theabyss:incorythe_sword_mkii",
+      "count": 1
+    }
+  ]
+}

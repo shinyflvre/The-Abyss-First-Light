@@ -1,0 +1,103 @@
+{
+  "name": "奥术",
+  "icon": "theabyss:arcane_workbench",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:arcane_workbench",
+      "title": "奥术",
+      "text": "用奥术工作台释放你内心的魔法师吧！这张特殊的合成台能让你制作强大的魔法神器，比如能让你施放法术的戒指。只有当四根充能的深渊充能柱环绕在它周围时，它才能工作，详见下一章。安装 JEI 可查看所有配方。"
+    },
+    {
+      "type": "multiblock",
+      "title": "搭建",
+      "pattern": [
+        [
+          "GGGGG",
+          "GGGGG",
+          "GGGGG",
+          "GGGGG",
+          "GGGGG"
+        ],
+        [
+          "P...P",
+          ".....",
+          "..A..",
+          ".....",
+          "P...P"
+        ]
+      ],
+      "mapping": {
+        "G": "minecraft:grass_block",
+        "A": "theabyss:arcane_workbench",
+        "P": "theabyss:abyssal_energetica"
+      },
+      "text": "工作台放在中间，每个斜角各放一根深渊充能柱，距离两格且处于同一高度。"
+    },
+    {
+      "type": "text",
+      "title": "为其供能",
+      "text": "四根深渊充能柱为工作台供能。合成四根（配方如下），在每个斜角各放一根，距离两格且处于同一高度，如搭建图所示。然后用洛兰能量右键每根柱子：它会悬浮在碗状凹槽上方。当四根全部充能后，光带会流入工作台，它便可以合成物品了。能量永远不会被消耗，用空手即可取回。"
+    },
+    {
+      "type": "crafting",
+      "title": "深渊充能柱",
+      "recipe": "theabyss:abyssal_energetica",
+      "grid": [
+        "theabyss:stone_brick_chiseled",
+        "theabyss:loran",
+        "theabyss:stone_brick_chiseled",
+        "",
+        "theabyss:stone_brick_pillar",
+        "",
+        "theabyss:stone_brick_chiseled",
+        "theabyss:stone_brick_pillar",
+        "theabyss:stone_brick_chiseled"
+      ],
+      "result": "theabyss:abyssal_energetica",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "title": "洛兰能量",
+      "recipe": "theabyss:loran_energy_rcp",
+      "grid": [
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:incorythe_gem",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran"
+      ],
+      "result": "theabyss:loran_energy",
+      "count": 1
+    },
+    {
+      "type": "block",
+      "block": "theabyss:arcane_workbench",
+      "title": "奥术"
+    },
+    {
+      "type": "crafting",
+      "title": "奥术",
+      "result": "theabyss:arcane_workbench",
+      "count": 1,
+      "grid": [
+        "theabyss:cobble_stone",
+        "theabyss:blaru_planks",
+        "theabyss:cobble_stone",
+        "theabyss:blaru_planks",
+        "theabyss:loran_energy",
+        "theabyss:blaru_planks",
+        "theabyss:cobble_stone",
+        "theabyss:blaru_planks",
+        "theabyss:cobble_stone"
+      ]
+    }
+  ]
+}

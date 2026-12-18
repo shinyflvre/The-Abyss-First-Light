@@ -1,0 +1,33 @@
+{
+  "name": "骑士剑",
+  "icon": "theabyss:knight_sword",
+  "category": "weapons",
+  "order": 11,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:knight_sword",
+      "title": "骑士剑",
+      "text": "由骑士锭锻造而成，这把巨剑比任何普通刀刃都更具威力。它造成 16 点攻击伤害，攻击速度缓慢却极具压迫感，为 1.6，可使用 1664 次。每一次挥砍都是令敌人难忘的重击。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:knight_sword_rcp",
+      "title": "配方",
+      "text": "顶部一块骑士锭，中间一块，两侧各一块冰核石，下方一根木棍。",
+      "grid": [
+        "",
+        "theabyss:knight_ingot",
+        "",
+        "theabyss:icora_stone",
+        "theabyss:knight_ingot",
+        "theabyss:icora_stone",
+        "",
+        "#c:rods/wooden",
+        ""
+      ],
+      "result": "theabyss:knight_sword",
+      "count": 1
+    }
+  ]
+}

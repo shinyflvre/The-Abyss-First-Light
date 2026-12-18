@@ -1,0 +1,87 @@
+{
+  "name": "绯岩盔甲",
+  "icon": "theabyss:garnite_armor_chestplate",
+  "category": "armors",
+  "order": 4,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:garnite_armor_chestplate",
+      "title": "绯岩盔甲",
+      "text": "沉重而不可动摇，绯岩盔甲让你稳如磐石。头盔提供 5 点护甲，胸甲 6 点，护腿 6 点，靴子 5 点，全套共 22 点护甲。每件另有 3.5 韧性和高达 40% 的击退抗性，因此无论受到多重的攻击，全套盔甲都能让你屹立不倒。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:garnite_helmet_rcp",
+      "title": "头盔",
+      "text": "绯岩锭可直接从绯岩矿石中掉落。",
+      "grid": [
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:garnite_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:garnite_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot"
+      ],
+      "result": "theabyss:garnite_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:garnite_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot"
+      ],
+      "result": "theabyss:garnite_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:garnite_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot",
+        "theabyss:garnite_ingot",
+        "",
+        "theabyss:garnite_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:garnite_armor_boots",
+      "count": 1
+    }
+  ]
+}

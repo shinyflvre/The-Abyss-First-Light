@@ -1,0 +1,58 @@
+{
+  "name": "梦能提取器",
+  "icon": "theabyss:somnium_extractor",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium_extractor",
+      "title": "梦能提取器",
+      "text": "梦能是激活远古神器与魔法戒指的宝贵资源。它可以装在瓶中以备后用，只要搭配得当的强化，你甚至能更高效地再生并使用梦能。所以不要低估梦能的力量——它是你装备库中不可或缺的一部分。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:somnium_extractor",
+      "title": "梦能提取器",
+      "text": "你需要它来从洛兰中提取梦能。"
+    },
+    {
+      "type": "crafting",
+      "title": "梦能提取器",
+      "result": "theabyss:loran_energy",
+      "count": 1,
+      "grid": [
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:incorythe_gem",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran",
+        "theabyss:loran"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "使用洛兰和洛兰催化剂来提取梦能。如果你提取出了梦能，就可以制作梦能瓶来补充你的梦能！"
+    },
+    {
+      "type": "crafting",
+      "title": "梦能瓶",
+      "result": "theabyss:bottle_of_somnium",
+      "count": 1,
+      "grid": [
+        "theabyss:somnium",
+        "",
+        "",
+        "minecraft:glass_bottle",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "研究台",
+  "icon": "theabyss:research_table",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:research_table",
+      "title": "研究台",
+      "text": "用研究台解锁宇宙的奥秘吧！这个工具能让你在用水晶切割机切割水晶、神器等物品之前先对它们进行研究。别冒着损毁宝物的风险——一定要先研究。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:research_table",
+      "title": "研究台"
+    },
+    {
+      "type": "crafting",
+      "title": "研究台",
+      "result": "theabyss:research_table",
+      "count": 1,
+      "grid": [
+        "minecraft:stick",
+        "minecraft:glass",
+        "theabyss:loran",
+        "minecraft:stick",
+        "theabyss:cobble_stone",
+        "",
+        "theabyss:loran",
+        "",
+        "minecraft:iron_pickaxe"
+      ]
+    }
+  ]
+}

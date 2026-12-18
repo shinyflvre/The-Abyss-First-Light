@@ -1,0 +1,14 @@
+{
+  "name": "幻影神器",
+  "icon": "theabyss:artifact_of_phantoms",
+  "category": "magic_items",
+  "order": 6,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:artifact_of_phantoms",
+      "title": "幻影神器",
+      "text": "像拉弓一样拉开幻影神器并松手，射出感染幻影的毒液箭矢。每次射击消耗 5.0 梦能，并使法杖略微磨损，它一共能承受 500 次射击。每次射击后，法杖需要两秒钟重新积蓄毒液。箭矢飞行迅疾而笔直，造成 4.0 点魔法伤害，并使目标中毒三秒。这把法杖极少出现在幻影地穴的某个藏宝处——那是被一圈深色滴水石守护的箱子。"
+    }
+  ]
+}

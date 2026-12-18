@@ -1,0 +1,32 @@
+{
+  "name": "时间图腾",
+  "icon": "theabyss:totem_of_time",
+  "category": "magic_items",
+  "order": 3,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:totem_of_time",
+      "title": "时间图腾",
+      "text": "时间图腾会把你从死亡中拯救出来，取消你的死亡并完全恢复你的生命值，即使它只是放在物品栏的任意位置。在那一瞬间，它会冻结你周围的时间。20 格范围内的所有生物都会被定格 10 秒，而你却可以自由行动、重整旗鼓并扭转战局。被波及的其他玩家同样会被冻结。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:totem_of_time_rcp",
+      "title": "配方",
+      "grid": [
+        "theabyss:loran",
+        "theabyss:loran_energy",
+        "theabyss:loran",
+        "",
+        "minecraft:totem_of_undying",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:totem_of_time",
+      "count": 1
+    }
+  ]
+}

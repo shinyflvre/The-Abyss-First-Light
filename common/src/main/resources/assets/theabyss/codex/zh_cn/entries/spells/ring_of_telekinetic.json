@@ -1,0 +1,40 @@
+{
+  "name": "念力之戒",
+  "icon": "theabyss:ring_of_telekinetic",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_telekinetic",
+      "title": "念力之戒",
+      "text": "装备这枚戒指，用黑暗锁链束缚你的敌人，把他们拖上高空，再以粉碎性的力量狠狠摔下。30 个方块内最多可同时擒住十二只生物。这枚戒指消耗 35.0 梦能来驱动它毁灭性的能力。释放这可怕的一击，看着你的敌人在你面前崩溃。"
+    },
+    {
+      "type": "text",
+      "title": "制作",
+      "text": "与这件特殊的造物一同踏上魔法与创造的旅程吧！要制作它，你需要驾驭奥术的力量——那是一种神秘而古老、蕴藏着宇宙秘密的力量。借助它，你就能让这件造物焕发生机，释放出全部的魔法潜能。还等什么？收集材料，今天就开始制作这件神秘之物吧！"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "result": "theabyss:ring_of_ring",
+      "inputs": [
+        "theabyss:ender_crystal_shard",
+        "theabyss:hollow_powder",
+        "theabyss:ender_crystal_shard",
+        "theabyss:hollow_powder",
+        "theabyss:ender_crystal_shard",
+        "theabyss:hollow_powder",
+        "theabyss:ender_crystal_shard",
+        "theabyss:hollow_powder"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/arcane_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

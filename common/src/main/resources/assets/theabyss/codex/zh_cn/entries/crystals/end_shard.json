@@ -1,0 +1,18 @@
+{
+  "name": "末影水晶碎片",
+  "icon": "theabyss:ender_crystal_shard",
+  "category": "crystals",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ender_crystal_shard",
+      "title": "末影水晶碎片",
+      "text": "你是否曾踏入《我的世界》中神秘的末地维度？如果是，你可能已经偶然见过末影水晶碎片，它们散布在这片奇异而超凡的地貌各处。这些闪亮的晶体在末地相当常见，你能在许多地方看到它们明亮地发光。"
+    },
+    {
+      "type": "text",
+      "text": "有些玩家相信末影水晶碎片蕴含着强大的力量与谜团，因此想方设法尽可能多地收集。谁知道这些神秘的晶体还藏着怎样的秘密呢？"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "诺萨杰之冠",
+  "icon": "theabyss:crown_of_nosaj",
+  "category": "magic_items",
+  "order": 8,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:crown_of_nosaj",
+      "title": "诺萨杰之冠",
+      "text": "诺萨杰之冠蕴含着一位被遗忘的统治者的威能。你无需佩戴它，只要将它放在物品栏的任意位置，就能获得力量与幸运。只要王冠在你身边，这些效果就会不断自我更新。"
+    }
+  ]
+}

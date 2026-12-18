@@ -1,0 +1,36 @@
+{
+  "name": "同心之契",
+  "icon": "theabyss:shared_heart",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:shared_heart",
+      "title": "同心之契",
+      "text": "两颗灵魂守卫之心与两支罗卡号角，将你的心脏与每一个胆敢伤害你的存在绑定在一起。药效持续 1 分钟。"
+    },
+    {
+      "type": "text",
+      "title": "作用原理",
+      "text": "每一个攻击你的生物都会承受它施加于你的伤害的一半，无论它用的是利爪、刀刃还是箭矢。挡下这一击的盾牌，也会挡下它的回响。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "recipe": "theabyss:shared_heart_rcp",
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "将所需物品放入左右两侧的试管中。"
+      ],
+      "inputs": [
+        "theabyss:soul_heart",
+        "theabyss:roka_horn",
+        "theabyss:soul_heart",
+        "theabyss:roka_horn"
+      ],
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy"
+    }
+  ]
+}

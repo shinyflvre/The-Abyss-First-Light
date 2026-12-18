@@ -1,0 +1,37 @@
+{
+  "name": "梦境穿梭器",
+  "icon": "theabyss:dream_shifter",
+  "category": "magic_items",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:dream_shifter",
+      "title": "梦境穿梭器",
+      "text": "借助梦境穿梭器在世界之间穿行。在主世界右键使用，你会被送到深渊中完全相同的坐标。在深渊中再次使用，它会以同样的方式把你带回家。每次穿梭之后，梦境穿梭器需要 30 秒来积蓄力量，之后才能再次使用。"
+    },
+    {
+      "type": "text",
+      "title": "一句告诫",
+      "text": "由于你会在另一个世界的完全相同位置抵达，请务必在开阔的平地上进行穿梭。彼岸在你站立之处可能藏着一堵墙，或是原本干燥的陆地上变成了一片水，你可能会在抵达时窒息或溺亡。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:dream_shifter_rcp",
+      "title": "配方",
+      "grid": [
+        "theabyss:ender_crystal_ore",
+        "theabyss:crimson_crystal_ore",
+        "theabyss:ender_crystal_ore",
+        "theabyss:loran",
+        "minecraft:ghast_tear",
+        "theabyss:loran",
+        "theabyss:ender_crystal_ore",
+        "theabyss:warped_crystal_ore",
+        "theabyss:ender_crystal_ore"
+      ],
+      "result": "theabyss:dream_shifter",
+      "count": 1
+    }
+  ]
+}

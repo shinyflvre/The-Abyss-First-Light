@@ -1,0 +1,41 @@
+{
+  "name": "抗感染精华",
+  "icon": "theabyss:anti_infect_essence",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:anti_infect_essence",
+      "title": "抗感染精华",
+      "text": "对于任何踏入危机四伏的深渊维度的人来说，抗感染精华都是救命的工具。这片领域的空气中弥漫着有毒孢子，它们会引发持续性的疾病，并导致缓慢而痛苦的死亡。为了活下去，你需要尽快合成两到四份这种精华来保护自己免受感染。别让深渊的毒气再夺走一个牺牲者——带上抗感染精华，安心呼吸。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "抗感染精华是一种强效药剂，可在梦能灌注器中合成。要制作这剂必备药水，你需要借助洛兰的能量，以及名为梦能的神秘物质。无论你是要对抗致命孢子，还是寻求对深渊中其他危险的防护，这种精华在你的旅途中都必定派得上用场。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:rotten_flesh",
+        "theabyss:rotten_flesh",
+        "theabyss:rotten_flesh",
+        "theabyss:rotten_flesh"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成抗感染药剂，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

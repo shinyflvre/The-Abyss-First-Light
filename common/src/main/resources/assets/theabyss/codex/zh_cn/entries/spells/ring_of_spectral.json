@@ -1,0 +1,40 @@
+{
+  "name": "灵界之戒",
+  "icon": "theabyss:ring_of_spectral",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_spectral",
+      "title": "灵界之戒",
+      "text": "戴上这枚幽灵般的戒指，踏入这个世界的彼岸！当你穿越到星界位面时，周围的世界会化作闪烁的珍珠色，没有任何活物还能看见你。悄无声息地绕过一切危险，再次使用戒指即可返回。穿越消耗 15.0 梦能，停留在彼岸每秒消耗 1.0 梦能。"
+    },
+    {
+      "type": "text",
+      "title": "星界位面",
+      "text": "在彼岸，没有任何生物能伤害你，你也无法伤害任何生物，箭矢与攻击都会直接穿过。但要小心，坠落、岩浆和虚空依然会伤害你！破坏方块、放置方块和打开箱子仍然可行，但这些行动每一种都会额外消耗梦能。当你的梦能耗尽时，你会被拉回原来的世界。"
+    },
+    {
+      "type": "text",
+      "title": "制作",
+      "text": "这枚戒指曾被认为早已失传，如今可以在奥术工作台重新制作：中间放一枚隐形之戒，四周依次摆上幻影精粹与空洞粉末，将它与彼岸绑定。极少数情况下，成品戒指也会出现在幻影箱的藏匿处中——那是由一圈深色滴水石守护的箱子。"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "recipe": "theabyss:ring_of_spectral_rcp",
+      "result": "theabyss:ring_of_invisibility",
+      "inputs": [
+        "theabyss:phantom_essence",
+        "theabyss:hollow_powder",
+        "theabyss:phantom_essence",
+        "theabyss:hollow_powder",
+        "theabyss:phantom_essence",
+        "theabyss:hollow_powder",
+        "theabyss:phantom_essence",
+        "theabyss:hollow_powder"
+      ]
+    }
+  ]
+}

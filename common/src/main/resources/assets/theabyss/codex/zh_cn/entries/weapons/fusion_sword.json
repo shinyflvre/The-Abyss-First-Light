@@ -1,0 +1,33 @@
+{
+  "name": "聚变剑",
+  "icon": "theabyss:fusion_sword",
+  "category": "weapons",
+  "order": 5,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:fusion_sword",
+      "title": "聚变剑",
+      "text": "源自聚变锭的力量，这把剑以 1.8 的攻击速度造成 9 点攻击伤害。2228 次的耐久让它能长久陪伴在你身边，轻松斩开深渊的生物。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:fusion_sword_rcp",
+      "title": "配方",
+      "text": "在木棍上方放置两块聚变锭。",
+      "grid": [
+        "theabyss:fusion_ingot",
+        "",
+        "",
+        "theabyss:fusion_ingot",
+        "",
+        "",
+        "#c:rods/wooden",
+        "",
+        ""
+      ],
+      "result": "theabyss:fusion_sword",
+      "count": 1
+    }
+  ]
+}

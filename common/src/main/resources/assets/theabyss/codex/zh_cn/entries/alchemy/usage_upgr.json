@@ -1,0 +1,41 @@
+{
+  "name": "梦能使用",
+  "icon": "theabyss:somnium_upgrade",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium_upgrade",
+      "title": "梦能使用升级",
+      "text": "梦能使用升级精华是一种强大的工具，能让使用者在使用法术、神器或戒指时节省能量。这种精华可饮用 3 到 5 次，以发挥最大效果，并帮助使用者在战斗或其他场合中坚持更久。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "梦能使用升级可在梦能灌注器中以洛兰能量和梦能为原料合成。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:roka_horn",
+        "theabyss:node_shard",
+        "theabyss:phantom_soul_item",
+        "theabyss:soul_heart"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成梦能使用升级，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

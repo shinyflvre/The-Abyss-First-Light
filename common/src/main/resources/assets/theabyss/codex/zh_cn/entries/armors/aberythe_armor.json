@@ -1,0 +1,87 @@
+{
+  "name": "渊灵盔甲",
+  "icon": "theabyss:aberythe_armor_chestplate",
+  "category": "armors",
+  "order": 3,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:aberythe_armor_chestplate",
+      "title": "渊灵盔甲",
+      "text": "这套盔甲由珍贵的渊灵宝石锻造而成，是你旅途中坚实可靠的伙伴。头盔提供 4 点护甲，胸甲 7 点，护腿 6 点，靴子 4 点，全套共 21 点护甲。每件另有 3.5 韧性和 10% 的击退抗性。它没有隐藏的力量，但能很好地保护你免受深渊生物的伤害。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:aberythe_helmet_rcp",
+      "title": "头盔",
+      "text": "渊灵宝石开采自渊灵矿石，分布在高度 2 至 14 之间。",
+      "grid": [
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:aberythe_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:aberythe_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem"
+      ],
+      "result": "theabyss:aberythe_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:aberythe_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem"
+      ],
+      "result": "theabyss:aberythe_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:aberythe_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem",
+        "theabyss:aberythe_gem",
+        "",
+        "theabyss:aberythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:aberythe_armor_boots",
+      "count": 1
+    }
+  ]
+}

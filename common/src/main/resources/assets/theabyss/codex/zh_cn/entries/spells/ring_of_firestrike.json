@@ -1,0 +1,40 @@
+{
+  "name": "烈焰打击之戒",
+  "icon": "theabyss:ring_of_firestrike",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_firestrike",
+      "title": "烈焰打击之戒",
+      "text": "准备好用这枚不可思议的戒指释放烈焰毁灭吧！它会以极快的速度射出一发燃烧的弹矢，将敌人击退，甚至能穿透最多两个敌人。但要小心，这项火焰能力需要消耗 25.0 点梦能。你准备好驾驭炼狱之力了吗？"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "踏上魔法与创造的旅程，制作这件特殊的器物！你需要驾驭奥术的力量——一种神秘而古老、蕴藏着宇宙秘密的力量。借助它，你将能让这件器物重获新生，释放它全部的魔法潜能。还等什么？收集材料，今天就开始制作这件神秘物品吧！"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "result": "theabyss:ring_of_fire",
+      "inputs": [
+        "theabyss:crimson_crystal_shard",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_crystal_shard",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_crystal_shard",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_crystal_shard",
+        "minecraft:blaze_powder"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/arcane_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

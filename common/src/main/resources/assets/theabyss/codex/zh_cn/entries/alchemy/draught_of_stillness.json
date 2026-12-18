@@ -1,0 +1,36 @@
+{
+  "name": "静谧药水",
+  "icon": "theabyss:draught_of_stillness",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:draught_of_stillness",
+      "title": "静谧药水",
+      "text": "冰霜碎片与节点碎片浸泡在梦能之中，化作一剂如冰封湖面般平静的药水。在 3 分钟内，它能让你的梦能回流速度提升至三倍。"
+    },
+    {
+      "type": "text",
+      "title": "作用原理",
+      "text": "这份馈赠只回应耐心。你必须完全静止不动，且生命值必须全满，否则回流会立即停止。即使你从未学会恢复梦能，静立也能让它回到你体内。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "recipe": "theabyss:draught_of_stillness_rcp",
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "将所需物品放入左右两侧的试管中。"
+      ],
+      "inputs": [
+        "theabyss:frost_crystal_shard",
+        "theabyss:node_shard",
+        "theabyss:frost_crystal_shard",
+        "theabyss:node_shard"
+      ],
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy"
+    }
+  ]
+}

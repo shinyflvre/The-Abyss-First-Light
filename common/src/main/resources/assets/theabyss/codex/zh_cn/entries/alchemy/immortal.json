@@ -1,0 +1,41 @@
+{
+  "name": "不朽物质",
+  "icon": "theabyss:immortal_substance",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:immortal_substance",
+      "title": "不朽物质",
+      "text": "不朽物质是一种神秘的精华，能赋予使用者不朽，使其免于死亡。然而这份力量也伴随着警告：请谨慎使用这种精华，它可能带来意料之外的后果。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "不朽物质可在梦能灌注器中以洛兰能量和梦能为原料合成。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:apple_of_immortality",
+        "minecraft:apple",
+        "theabyss:apple_of_immortality",
+        "minecraft:apple"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成不朽精华，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

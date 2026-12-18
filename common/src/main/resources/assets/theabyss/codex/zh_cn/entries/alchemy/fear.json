@@ -1,0 +1,41 @@
+{
+  "name": "抗恐惧精华",
+  "icon": "theabyss:anti_fear_essence",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:anti_fear_essence",
+      "title": "抗恐惧精华",
+      "text": "面对未知时，抗恐惧精华是一件值得随身携带的强力工具。当黑暗逼近、恐惧开始攫住你时，这种精华能帮你坚持下去，并暂时压制内心的恐惧。不仅如此，它还能提升你的力量与抗击打能力，使你强韧 10%。别让恐惧拖住你的脚步——在穿越深渊的旅途中带上抗恐惧精华吧。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "抗恐惧精华是一种强效药剂，可在梦能灌注器中合成。要制作这种精华，你需要借助洛兰的能量，以及名为梦能的神秘物质。无论你是要直面恐惧，还是想在战斗中多一份优势，这种精华在你的深渊之旅中都必定派得上用场。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:roka_horn",
+        "theabyss:roka_horn",
+        "theabyss:roka_horn",
+        "theabyss:roka_horn"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成抗恐惧精华，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

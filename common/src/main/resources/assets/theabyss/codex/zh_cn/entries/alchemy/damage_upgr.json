@@ -1,0 +1,41 @@
+{
+  "name": "梦能伤害",
+  "icon": "theabyss:somnium_damage_upragde",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium_damage_upragde",
+      "title": "梦能伤害升级",
+      "text": "梦能伤害升级精华能增强法术、神器与戒指的威力，使它们在战斗中更具优势。但使用这种精华时务必谨慎，它可能引发幻觉，并将使用者引向黑暗。请明智使用，风险自负。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "梦能伤害升级可在梦能灌注器中以洛兰能量和梦能为原料合成。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:roka_horn",
+        "theabyss:elder_eye",
+        "theabyss:crystal_hand",
+        "theabyss:creeper_dust"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成梦能伤害升级，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

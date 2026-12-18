@@ -1,0 +1,92 @@
+{
+  "name": "炽炎晶盔甲",
+  "icon": "theabyss:ignisithe_armor_chestplate",
+  "category": "armors",
+  "order": 2,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ignisithe_armor_chestplate",
+      "title": "炽炎晶盔甲",
+      "text": "这套盔甲诞生于炽热的炽炎晶宝石，火焰在它面前形同虚设。头盔提供 5 点护甲，胸甲 6 点，护腿 5 点，靴子 4 点，全套共 20 点护甲。每件另有 3.5 韧性和 10% 的击退抗性。"
+    },
+    {
+      "type": "text",
+      "title": "能力",
+      "text": "穿越火焰与岩浆如同闲庭信步！只要穿着炽炎晶胸甲，你就会获得抗火效果，免受灼烧与岩浆高温的伤害。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:ignisithe_helmet_rcp",
+      "title": "头盔",
+      "text": "炽炎晶宝石开采自炽炎晶矿石，分布在高度 2 至 30 之间。",
+      "grid": [
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:ignisithe_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:ignisithe_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem"
+      ],
+      "result": "theabyss:ignisithe_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:ignisithe_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem"
+      ],
+      "result": "theabyss:ignisithe_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:ignisithe_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem",
+        "theabyss:ignisithe_gem",
+        "",
+        "theabyss:ignisithe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:ignisithe_armor_boots",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "梦能",
+  "icon": "theabyss:somnium",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium",
+      "title": "梦能",
+      "text": "梦能是一种宝贵的能源，通过专用设备和洛兰催化剂从洛兰中提取而来。只有技艺精湛的梦能大师才完全掌握将洛兰转化为可用梦能的工艺。凭借改变我们为世界供能方式的潜力，梦能备受追捧。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:loran_flower",
+      "title": "洛兰花",
+      "text": "梦能可以从洛兰中提取。"
+    }
+  ]
+}

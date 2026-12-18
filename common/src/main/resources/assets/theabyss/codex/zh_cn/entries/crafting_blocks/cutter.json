@@ -1,0 +1,36 @@
+{
+  "name": "水晶切割机",
+  "icon": "theabyss:crystal_cutter",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:crystal_cutter",
+      "title": "水晶切割机",
+      "text": "想把原石水晶变成闪亮的碎片？水晶切割机正是你的得力工具。但在开始切割之前，请务必先在研究台上研究这些水晶。这能让你更好地了解它们的特性，并帮助你获得最佳成果。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:crystal_cutter",
+      "title": "水晶切割机"
+    },
+    {
+      "type": "crafting",
+      "title": "水晶切割机",
+      "result": "theabyss:crystal_cutter",
+      "count": 1,
+      "grid": [
+        "",
+        "theabyss:loran",
+        "",
+        "theabyss:cobble_stone",
+        "minecraft:stonecutter",
+        "theabyss:cobble_stone",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

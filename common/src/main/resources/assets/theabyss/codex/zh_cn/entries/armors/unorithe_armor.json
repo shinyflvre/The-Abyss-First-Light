@@ -1,0 +1,92 @@
+{
+  "name": "虚穹盔甲",
+  "icon": "theabyss:unorithe_armor_chestplate",
+  "category": "armors",
+  "order": 8,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:unorithe_armor_chestplate",
+      "title": "虚穹盔甲",
+      "text": "深渊的终极盔甲！虚穹盔甲是你能穿戴的最坚固、最耐用的套装。头盔提供 6 点护甲，胸甲 8 点，护腿 7 点，靴子 5 点，全套共 26 点护甲。每件另有 3.0 韧性和 40% 的击退抗性，耐久也超过其他任何盔甲。"
+    },
+    {
+      "type": "text",
+      "title": "能力",
+      "text": "疾如疾风！穿着虚穹护腿时你将获得速度效果，虚穹靴子则赋予你跳跃提升，让你跳得比以往更高。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:unorithe_helmet_rcp",
+      "title": "头盔",
+      "text": "将每件幻影盔甲与一个虚穹锭合成。虚穹锭由泰坦骨骼、下界合金锭和一个幻影锭合成。",
+      "grid": [
+        "theabyss:phantom_armor_helmet",
+        "theabyss:unorithe_ingot",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:unorithe_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:unorithe_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:phantom_armor_chestplate",
+        "theabyss:unorithe_ingot",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:unorithe_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:unorithe_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:phantom_armor_leggings",
+        "theabyss:unorithe_ingot",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:unorithe_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:unorithe_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:phantom_armor_boots",
+        "theabyss:unorithe_ingot",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:unorithe_armor_boots",
+      "count": 1
+    }
+  ]
+}

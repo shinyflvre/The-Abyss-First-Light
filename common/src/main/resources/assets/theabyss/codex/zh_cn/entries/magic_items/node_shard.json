@@ -1,0 +1,19 @@
+{
+  "name": "节点碎片",
+  "icon": "theabyss:node_shard",
+  "category": "magic_items",
+  "order": 12,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:node_shard",
+      "title": "节点碎片",
+      "text": "节点碎片是原始能量发出的微光碎片。立刻吃下一枚，节点效果便会在你体内奔涌 10 秒，赋予你速度 V 与跳跃提升 II。它们可以堆叠至 8 个，制作速度之戒与某些梦能升级也需要用到。"
+    },
+    {
+      "type": "text",
+      "title": "获取方式",
+      "text": "节点碎片以节点水晶的形态生长在史莱姆森林的黏液树木与倒木上。击碎一块节点水晶即可获得三枚节点碎片。"
+    }
+  ]
+}

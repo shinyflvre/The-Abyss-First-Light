@@ -1,0 +1,33 @@
+{
+  "name": "水晶弓",
+  "icon": "theabyss:crystal_bow",
+  "category": "weapons",
+  "order": 23,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:crystal_bow",
+      "title": "水晶弓",
+      "text": "将深渊水晶碎片绑在月华木握把上，这把弓便化作一支光之长枪。它的箭矢比普通弓多飞 25% 的距离，并多造成 1 点伤害，且 576 次的耐久比普通弓多出一半。它可以像任何弓一样附魔。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:crystal_bow",
+      "title": "配方",
+      "text": "两块深渊水晶碎片作弓臂，一根月华木棍作握把，外加三根线。月华木棍无法制作普通弓。",
+      "grid": [
+        "",
+        "theabyss:abyss_crystal_shard",
+        "minecraft:string",
+        "theabyss:luna_stick",
+        "",
+        "minecraft:string",
+        "",
+        "theabyss:abyss_crystal_shard",
+        "minecraft:string"
+      ],
+      "result": "theabyss:crystal_bow",
+      "count": 1
+    }
+  ]
+}

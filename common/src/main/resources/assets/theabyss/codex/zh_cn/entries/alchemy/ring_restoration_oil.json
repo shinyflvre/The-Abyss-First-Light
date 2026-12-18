@@ -1,0 +1,36 @@
+{
+  "name": "戒指修复油",
+  "icon": "theabyss:ring_restoration_oil",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_restoration_oil",
+      "title": "戒指修复油",
+      "text": "感染黏液与节点碎片熬煮后化为浓稠的金色油液。用它涂抹你的戒指，即可为其恢复 100 点耐久。"
+    },
+    {
+      "type": "text",
+      "title": "作用原理",
+      "text": "油液会平均分配给你携带的每一枚已佩戴的戒指：无论是戴在手上、放在背包里，还是嵌在护手之中。如果没有佩戴任何戒指，油液会留在瓶中。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "recipe": "theabyss:ring_restoration_oil_rcp",
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "将所需物品放入左右两侧的试管中。"
+      ],
+      "inputs": [
+        "theabyss:infected_slime",
+        "theabyss:node_shard",
+        "theabyss:infected_slime",
+        "theabyss:node_shard"
+      ],
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy"
+    }
+  ]
+}

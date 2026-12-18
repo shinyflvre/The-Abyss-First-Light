@@ -1,0 +1,33 @@
+{
+  "name": "幻核晶 MKI",
+  "icon": "theabyss:incorythe_sword",
+  "category": "weapons",
+  "order": 8,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:incorythe_sword",
+      "title": "幻核晶 MKI",
+      "text": "幻核晶是你能挖掘到的最稀有宝石，用它打造的剑值得你花费每一秒去寻找。幻核晶 MKI 造成 12.5 点攻击伤害，攻击速度为 2.0，耐久高达惊人的 3512 次。它也是其更强大继任者——幻核晶 MKII 的核心。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_sword_rcp",
+      "title": "配方",
+      "text": "在木棍上方放置两块幻核晶宝石。",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "",
+        "",
+        "theabyss:incorythe_gem",
+        "",
+        "",
+        "#c:rods/wooden",
+        "",
+        ""
+      ],
+      "result": "theabyss:incorythe_sword",
+      "count": 1
+    }
+  ]
+}

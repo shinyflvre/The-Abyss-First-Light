@@ -1,0 +1,33 @@
+{
+  "name": "绯岩剑",
+  "icon": "theabyss:garnite_sword",
+  "category": "weapons",
+  "order": 3,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:garnite_sword",
+      "title": "绯岩剑",
+      "text": "绯岩是一种坚韧的金属，用它打造的剑不会让你失望。8.5 点攻击伤害、1.8 的攻击速度以及 1800 次耐久，这把剑是每位想打出更高伤害的冒险者的可靠升级。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:garnite_sword_rcp",
+      "title": "配方",
+      "text": "在木棍上方放置两块绯岩锭。",
+      "grid": [
+        "theabyss:garnite_ingot",
+        "",
+        "",
+        "theabyss:garnite_ingot",
+        "",
+        "",
+        "#c:rods/wooden",
+        "",
+        ""
+      ],
+      "result": "theabyss:garnite_sword",
+      "count": 1
+    }
+  ]
+}

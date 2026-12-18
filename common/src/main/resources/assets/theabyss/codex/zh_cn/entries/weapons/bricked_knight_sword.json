@@ -1,0 +1,14 @@
+{
+  "name": "砖纹骑士剑",
+  "icon": "theabyss:bricked_knight_sword",
+  "category": "weapons",
+  "order": 10,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:bricked_knight_sword",
+      "title": "砖纹骑士剑",
+      "text": "这把沉重的冰冻之刃是冰骑士的武器。它造成 15 点攻击伤害，攻击速度为 1.7，可使用 1664 次。冰骑士手持此剑游荡于迷途之海与遗忘群山，只要运气稍好，击败其中之一后他就会把它留下。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "骨剑",
+  "icon": "theabyss:bone_sword_item",
+  "category": "weapons",
+  "order": 1,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:bone_sword_item",
+      "title": "骨剑",
+      "text": "深渊中的每位猎人都要从某处起步，而这把由泰坦之骨雕成的坚固利刃就是很好的第一步。它造成 5 点攻击伤害，攻击速度迅捷，为 2.0，可使用 512 次。深渊的冰骷髅与灵魂守卫携带的正是同样的剑，可见它已历经无数战斗。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:bone_sword_rcp",
+      "title": "配方",
+      "text": "在木棍上方放置两根泰坦之骨。",
+      "grid": [
+        "theabyss:fixed_bone",
+        "",
+        "",
+        "theabyss:fixed_bone",
+        "",
+        "",
+        "#c:rods/wooden",
+        "",
+        ""
+      ],
+      "result": "theabyss:bone_sword_item",
+      "count": 1
+    }
+  ]
+}

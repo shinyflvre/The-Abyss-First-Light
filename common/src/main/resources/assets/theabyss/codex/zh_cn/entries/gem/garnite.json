@@ -1,0 +1,20 @@
+{
+  "name": "绯岩锭",
+  "icon": "theabyss:garnite_ingot",
+  "category": "gem",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:garnite_ingot",
+      "title": "绯岩锭",
+      "text": "绯岩矿石可在黏液森林与夜林中找到，生成高度为 5 至 12。使用炽炎晶可以制作武器、护甲以及其他物品。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:garnite_ore",
+      "title": "绯岩矿石",
+      "text": "绯岩矿石。"
+    }
+  ]
+}

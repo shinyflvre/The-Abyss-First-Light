@@ -1,0 +1,13 @@
+{
+  "name": "20. 终章",
+  "icon": "minecraft:paper",
+  "category": "chronicles",
+  "order": 20,
+  "chronicle": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "不是每个故事都有圆满的结局。"
+    }
+  ]
+}

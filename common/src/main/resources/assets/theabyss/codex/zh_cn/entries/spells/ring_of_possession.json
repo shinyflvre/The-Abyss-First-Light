@@ -1,0 +1,40 @@
+{
+  "name": "附身之戒",
+  "icon": "theabyss:ring_of_possession",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_possession",
+      "title": "附身之戒",
+      "text": "用这枚摄人心魄的戒指抛下自己的躯体，接管另一只生物！看向 20 个方块内的任何生物，你的灵魂就会直接潜入其中。你可以像那只生物本身一样行走、跳跃和战斗，甚至使用它自己的力量，从烈焰人的火球到骷髅的箭矢。附身一只生物消耗 20.0 梦能，每停留一秒再消耗 2.0 梦能。"
+    },
+    {
+      "type": "text",
+      "title": "灵魂",
+      "text": "当你操控那只生物时，你的身体会一动不动地留在原地等待，并且不会受到伤害。潜行即可放手，你的灵魂会回到身体。如果那只生物死亡，你的灵魂会安然无恙地被拉回。强大的首领以及已被骑乘的生物会抵抗这枚戒指。"
+    },
+    {
+      "type": "text",
+      "title": "制作",
+      "text": "这枚戒指曾被认为早已失传，如今可以在奥术工作台重新制作：中间放一枚诅咒之戒，四周依次摆上亡者的灵魂之心与暗影粉末。"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "recipe": "theabyss:ring_of_possession_rcp",
+      "result": "theabyss:ring_of_curse",
+      "inputs": [
+        "theabyss:soul_heart",
+        "theabyss:tenebris_powder",
+        "theabyss:soul_heart",
+        "theabyss:tenebris_powder",
+        "theabyss:soul_heart",
+        "theabyss:tenebris_powder",
+        "theabyss:soul_heart",
+        "theabyss:tenebris_powder"
+      ]
+    }
+  ]
+}

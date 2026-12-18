@@ -1,0 +1,87 @@
+{
+  "name": "聚变盔甲",
+  "icon": "theabyss:fusion_armor_chestplate",
+  "category": "armors",
+  "order": 6,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:fusion_armor_chestplate",
+      "title": "聚变盔甲",
+      "text": "这套盔甲充盈着聚变矿石的原始能量，是每位附魔师梦寐以求的装备。头盔提供 5 点护甲，胸甲 7 点，护腿 6 点，靴子 6 点，全套共 24 点护甲。每件另有 3.5 韧性和 20% 的击退抗性。其附魔亲和度高达 100，为所有盔甲之最，因此你能在附魔台上获得最好的附魔。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:fusion_helmet_rcp",
+      "title": "头盔",
+      "text": "用铁锭围绕聚变矿石合成未充能的聚变锭，再放入熔炉冶炼以唤醒其中的能量。",
+      "grid": [
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:fusion_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:fusion_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot"
+      ],
+      "result": "theabyss:fusion_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:fusion_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot"
+      ],
+      "result": "theabyss:fusion_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:fusion_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot",
+        "theabyss:fusion_ingot",
+        "",
+        "theabyss:fusion_ingot",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:fusion_armor_boots",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "火焰之戒",
+  "icon": "theabyss:ring_of_fire",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_fire",
+      "title": "火焰之戒",
+      "text": "用这枚火焰戒指的力量点燃你的敌人。它燃烧的光环吞没附近的敌人，每次使用消耗 35.0 点梦能。看着你的敌人在火焰中被灼烧、痛苦挣扎。用这枚毁灭性的戒指把恐惧植入敌人的心中。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "踏上魔法与创造的旅程，制作这件特殊的器物！你需要驾驭奥术的力量——一种神秘而古老、蕴藏着宇宙秘密的力量。借助它，你将能让这件器物重获新生，释放它全部的魔法潜能。还等什么？收集材料，今天就开始制作这件神秘物品吧！"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "result": "theabyss:ring_of_ring",
+      "inputs": [
+        "theabyss:crimson_powder",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_powder",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_powder",
+        "minecraft:blaze_powder",
+        "theabyss:crimson_powder",
+        "minecraft:blaze_powder"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/arcane_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

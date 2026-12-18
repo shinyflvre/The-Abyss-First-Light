@@ -1,0 +1,6 @@
+{
+  "name": "炼金",
+  "description": "这里是炼金索引。它会告诉你每种药水有什么效果。不过配方请安装 JEI 来查看。",
+  "icon": "theabyss:somnium_upgrade",
+  "order": 4
+}

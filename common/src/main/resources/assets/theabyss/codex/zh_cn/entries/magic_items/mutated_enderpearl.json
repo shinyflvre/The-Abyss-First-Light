@@ -1,0 +1,32 @@
+{
+  "name": "异变末影珍珠",
+  "icon": "theabyss:mutated_enderpearl",
+  "category": "magic_items",
+  "order": 11,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:mutated_enderpearl",
+      "title": "异变末影珍珠",
+      "text": "一颗被洛兰与灵质扭曲的末影珍珠。按住右键像拉弓一样将其拉满，松手把它射出。它击中方块的地方，你会被立刻传送到那个位置，并在抵达时短暂失明且披上隐身。珍珠在投掷数次后便会损耗殆尽。制作传送之戒同样需要它。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:mutated_preal_rcp",
+      "title": "配方",
+      "grid": [
+        "theabyss:anima_nugget",
+        "",
+        "theabyss:loran",
+        "",
+        "minecraft:ender_pearl",
+        "",
+        "theabyss:loran",
+        "",
+        "theabyss:anima_nugget"
+      ],
+      "result": "theabyss:mutated_enderpearl",
+      "count": 1
+    }
+  ]
+}

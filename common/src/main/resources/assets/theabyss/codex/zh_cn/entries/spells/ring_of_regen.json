@@ -1,0 +1,40 @@
+{
+  "name": "再生之戒",
+  "icon": "theabyss:ring_of_reg",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_reg",
+      "title": "再生之戒",
+      "text": "想在战斗中迅速恢复状态吗？再生之戒前来助阵！这枚魔法戒指会回复你的生命值，并消耗 20.0 梦能来驱动它的力量。它是任何冒险者武器库中的完美补充。别再等待，现在就把再生之戒加入你的收藏吧！"
+    },
+    {
+      "type": "text",
+      "title": "制作",
+      "text": "与这件特殊的造物一同踏上魔法与创造的旅程吧！要制作它，你需要驾驭奥术的力量——那是一种神秘而古老、蕴藏着宇宙秘密的力量。借助它，你就能让这件造物焕发生机，释放出全部的魔法潜能。还等什么？收集材料，今天就开始制作这件神秘之物吧！"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "result": "theabyss:ring_of_ring",
+      "inputs": [
+        "theabyss:aurel_powder",
+        "theabyss:vitae_nugget",
+        "theabyss:aurel_powder",
+        "theabyss:vitae_nugget",
+        "theabyss:aurel_powder",
+        "theabyss:vitae_nugget",
+        "theabyss:aurel_powder",
+        "theabyss:vitae_nugget"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/arcane_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

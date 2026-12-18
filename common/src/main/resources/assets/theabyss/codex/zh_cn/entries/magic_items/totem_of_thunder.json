@@ -1,0 +1,32 @@
+{
+  "name": "雷霆图腾",
+  "icon": "theabyss:totem_of_thunder",
+  "category": "magic_items",
+  "order": 2,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:totem_of_thunder",
+      "title": "雷霆图腾",
+      "text": "雷霆图腾如同深渊图腾一样把你从死亡中拯救出来，取消你的死亡并完全恢复你的生命值，即使它只是放在物品栏的任意位置。随后它会释放风暴。你周围 10 格内的所有生物都会遭到雷击并承受 10 点伤害，惩罚任何胆敢把你击倒的人。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:totem_of_thunder_rcp",
+      "title": "配方",
+      "grid": [
+        "theabyss:thunder_stone",
+        "theabyss:loran",
+        "theabyss:thunder_stone",
+        "",
+        "minecraft:totem_of_undying",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:totem_of_thunder",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "虚穹剑",
+  "icon": "theabyss:unorithe_sword",
+  "category": "weapons",
+  "order": 7,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:unorithe_sword",
+      "title": "虚穹剑",
+      "text": "将你的幻影剑与一块虚穹锭融合，把它提升到新的层次。成品剑刃拥有 11 点攻击伤害、2.0 的迅捷攻击速度以及 3000 次耐久。对于精通幻影幽魂技艺的人来说，这是一件真正的武器。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:unorithe_sword_rcp",
+      "title": "配方",
+      "text": "将一把幻影剑放在一块虚穹锭旁边。",
+      "grid": [
+        "theabyss:phantom_sword",
+        "theabyss:unorithe_ingot",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:unorithe_sword",
+      "count": 1
+    }
+  ]
+}

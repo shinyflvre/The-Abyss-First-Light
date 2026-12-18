@@ -1,0 +1,33 @@
+{
+  "name": "爆炸手里剑",
+  "icon": "theabyss:shuriken_explosive",
+  "category": "weapons",
+  "order": 21,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:shuriken_explosive",
+      "title": "爆炸手里剑",
+      "text": "既然能让它爆炸，何必只满足于简单的切割？这枚飞镖装满了 TNT，一击中生物或方块就会爆炸，伤害附近的一切并破坏撞击点周围的方块。右键将其掷出。它可使用 8 次，所以明智地选择目标吧！"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:shuriken_explosive_rcp",
+      "title": "配方",
+      "text": "将一枚手里剑放在一块 TNT 旁边。",
+      "grid": [
+        "theabyss:shuriken",
+        "minecraft:tnt",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:shuriken_explosive",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "渊灵",
+  "icon": "theabyss:aberythe_gem",
+  "category": "gem",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:aberythe_gem",
+      "title": "渊灵",
+      "text": "渊灵可在蓝色森林、蓝色山脉、幻影陨坑与黏液森林中找到，生成高度为 2 至 14。使用渊灵可以制作武器、护甲以及其他物品。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:aberythe_ore",
+      "title": "渊灵",
+      "text": "渊灵矿石。"
+    }
+  ]
+}

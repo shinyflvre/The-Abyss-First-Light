@@ -1,0 +1,40 @@
+{
+  "name": "水晶之戒",
+  "icon": "theabyss:ring_of_crystals",
+  "category": "spells",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ring_of_crystals",
+      "title": "水晶之戒",
+      "text": "用这枚美丽的戒指，将深渊的粉色水晶塑造成武器！右键会射出一道水晶光弧，在飞行途中不断变宽，斩穿沿途的每一个生物，消耗 12.0 点梦能。当你的梦能伤害升级达到 3 级后，按下鼠标中键会在你头部周围凝聚五根水晶针，全部刺向你注视的位置，消耗 15.0 点梦能。"
+    },
+    {
+      "type": "text",
+      "title": "水晶的饥渴",
+      "text": "水晶渴望着生命。它们割出的每一道伤口都会有一部分生命回流到你身上并治愈你，因此你战斗得越久，就站得越久。两种水晶技艺都会随你的梦能伤害升级而变强，在“仅限生物”模式下它们会略过所有玩家。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "踏上魔法与创造的旅程，制作这件特殊的器物！你需要驾驭奥术的力量——一种神秘而古老、蕴藏着宇宙秘密的力量。水晶傀儡的水晶之手与史莱姆森林的节点碎片，赋予了它粉色的水晶之心。"
+    },
+    {
+      "type": "arcane",
+      "title": "配方",
+      "recipe": "theabyss:ring_of_crystals_rcp",
+      "result": "theabyss:ring_of_ring",
+      "inputs": [
+        "theabyss:crystal_hand",
+        "theabyss:node_shard",
+        "theabyss:crystal_hand",
+        "theabyss:node_shard",
+        "theabyss:crystal_hand",
+        "theabyss:node_shard",
+        "theabyss:crystal_hand",
+        "theabyss:node_shard"
+      ]
+    }
+  ]
+}

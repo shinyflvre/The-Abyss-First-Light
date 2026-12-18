@@ -1,0 +1,20 @@
+{
+  "name": "炽炎晶",
+  "icon": "theabyss:ignisithe_gem",
+  "category": "gem",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:ignisithe_gem",
+      "title": "炽炎晶",
+      "text": "炽炎晶可在蓝色森林、蓝色山脉与下界荒地中找到，生成高度为 2 至 30。使用炽炎晶可以制作武器、护甲以及其他物品。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:ignisithe_ore",
+      "title": "炽炎晶",
+      "text": "炽炎晶矿石。"
+    }
+  ]
+}

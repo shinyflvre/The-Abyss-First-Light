@@ -1,0 +1,41 @@
+{
+  "name": "梦能冷却",
+  "icon": "theabyss:somnium_cooldown_upgrade",
+  "category": "alchemy",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:somnium_cooldown_upgrade",
+      "title": "梦能冷却升级",
+      "text": "梦能冷却升级精华是一种强大的工具，能够缩短神器、戒指与法术的冷却时间。它最多可使用五次，以在战斗或其他场合中发挥最大效果。"
+    },
+    {
+      "type": "text",
+      "title": "合成",
+      "text": "梦能冷却升级可在梦能灌注器中以洛兰能量和梦能为原料合成。"
+    },
+    {
+      "type": "infuser",
+      "title": "配方",
+      "somnium": "theabyss:somnium",
+      "energy": "theabyss:loran_energy",
+      "inputs": [
+        "theabyss:crystal_hand",
+        "theabyss:node_shard",
+        "theabyss:crystal_hand",
+        "theabyss:node_shard"
+      ],
+      "notes": [
+        "将梦能和洛兰能量放入上方的输入槽。",
+        "要合成梦能冷却升级，请将所需物品放入左右两侧的试管中。"
+      ]
+    },
+    {
+      "type": "image",
+      "image": "theabyss:textures/guide/infuser/somnium_usage.png",
+      "title": "灌注器界面",
+      "border": true
+    }
+  ]
+}

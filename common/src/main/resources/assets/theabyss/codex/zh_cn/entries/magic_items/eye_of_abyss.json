@@ -1,0 +1,38 @@
+{
+  "name": "深渊之眼",
+  "icon": "theabyss:eye_of_abyss",
+  "category": "magic_items",
+  "order": 13,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:eye_of_abyss",
+      "title": "深渊之眼",
+      "text": "深渊之眼是开启夜刃囚笼的钥匙。找到一座夜之祭坛——它出现在幻影地穴、蓝山、布拉鲁森林、夜木林以及深渊平原——并用灵魂之心点燃其周围的全部八根砖石柱。"
+    },
+    {
+      "type": "text",
+      "title": "召唤夜刃",
+      "text": "然后手持深渊之眼右键点击祭坛。深渊之眼会被消耗，石柱将伴随闪电逐根熄灭，数秒之后夜刃便会从祭坛中升起。只要还有一根石柱未被点燃，祭坛就会拒绝这只眼睛。开始之前请做好万全准备。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:eye_of_abyss_rcp",
+      "title": "配方",
+      "text": "罗卡之角由夜木林的罗卡掉落，水晶之手由史莱姆森林的水晶魔像掉落，长老之眼则由蓝山的长老掉落。",
+      "grid": [
+        "",
+        "theabyss:roka_horn",
+        "",
+        "theabyss:crystal_hand",
+        "minecraft:ender_eye",
+        "theabyss:elder_eye",
+        "",
+        "minecraft:ghast_tear",
+        ""
+      ],
+      "result": "theabyss:eye_of_abyss",
+      "count": 1
+    }
+  ]
+}

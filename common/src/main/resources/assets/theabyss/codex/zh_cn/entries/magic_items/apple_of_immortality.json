@@ -1,0 +1,14 @@
+{
+  "name": "不朽之果",
+  "icon": "theabyss:apple_of_immortality",
+  "category": "magic_items",
+  "order": 9,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:apple_of_immortality",
+      "title": "不朽之果",
+      "text": "咬下不朽之果，在那珍贵的几个心跳之间，没有任何东西能伤害你。食用它会赋予你约五秒的不朽效果，期间你完全无敌。它还能恢复 4 点饱食度。炼金术士将它视为不朽物质的关键原料。"
+    }
+  ]
+}

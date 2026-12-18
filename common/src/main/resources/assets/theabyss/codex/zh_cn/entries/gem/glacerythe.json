@@ -1,0 +1,20 @@
+{
+  "name": "寒冰晶",
+  "icon": "theabyss:glacerythe_gem",
+  "category": "gem",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:glacerythe_gem",
+      "title": "寒冰晶",
+      "text": "寒冰晶在任何生物群系中都能找到，生成高度为 24 至 42。使用寒冰晶可以制作武器、护甲以及其他物品。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:glacerythe_ore",
+      "title": "寒冰晶",
+      "text": "寒冰晶矿石。"
+    }
+  ]
+}

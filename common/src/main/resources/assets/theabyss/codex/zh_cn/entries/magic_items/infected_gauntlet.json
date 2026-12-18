@@ -1,0 +1,58 @@
+{
+  "name": "感染护手",
+  "icon": "theabyss:infected_gauntlet",
+  "category": "magic_items",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:infected_gauntlet",
+      "title": "感染护手",
+      "text": "一只被深渊水晶侵蚀的护手。它可以同时佩戴最多五枚戒指。将它放在护手台中央，再把你的戒指套在环绕它的五根手指上。"
+    },
+    {
+      "type": "arcane",
+      "recipe": "theabyss:infected_gauntlet_rcp",
+      "title": "感染护手",
+      "notes": [
+        "只需要手部。",
+        "在奥术工作台中塑形。"
+      ],
+      "result": "theabyss:infected_slime",
+      "inputs": [
+        "theabyss:abyss_crystal_shard",
+        "theabyss:infected_leather",
+        "theabyss:abyss_crystal_shard",
+        "theabyss:infected_leather",
+        "theabyss:abyss_crystal_shard",
+        "theabyss:infected_leather",
+        "theabyss:abyss_crystal_shard",
+        "theabyss:infected_leather"
+      ]
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:gauntlet_station_rcp",
+      "title": "护手台",
+      "text": "护手放在中央，五枚戒指环绕其外。戒指只能在这里戴上与取下。",
+      "grid": [
+        "theabyss:abyss_crystal_shard",
+        "theabyss:loran_energy",
+        "theabyss:abyss_crystal_shard",
+        "",
+        "theabyss:abyss_crystal_shard",
+        "",
+        "theabyss:cobble_stone",
+        "theabyss:cobble_stone",
+        "theabyss:cobble_stone"
+      ],
+      "result": "theabyss:gauntlet_station",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "title": "法术轮盘",
+      "text": "手持护手时按住 R 键，会出现一个由你的戒指组成的轮盘。将准星指向某枚戒指并松开 R 键即可选定。右键施放所选戒指的法术，鼠标中键施放它的第二种魔法（如果有的话）。这两个按键都可以在深渊的按键设置中更改。"
+    }
+  ]
+}

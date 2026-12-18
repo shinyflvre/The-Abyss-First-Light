@@ -1,0 +1,92 @@
+{
+  "name": "幻核晶盔甲",
+  "icon": "theabyss:incorythe_armor_chestplate",
+  "category": "armors",
+  "order": 7,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:incorythe_armor_chestplate",
+      "title": "幻核晶盔甲",
+      "text": "这套盔甲使用深渊最稀有的宝石幻核晶制成，以铁制盔甲为基底，能让你成为势不可挡的战士。头盔提供 5 点护甲，胸甲 8 点，护腿 7 点，靴子 5 点，全套共 25 点护甲。每件另有 5.0 韧性，为所有盔甲中最高，以及 30% 的击退抗性。"
+    },
+    {
+      "type": "text",
+      "title": "能力",
+      "text": "驾驭最稀有宝石的力量！穿着幻核晶胸甲时你将获得力量，让每一击都更沉重。幻核晶靴子赋予你速度，让你跑赢任何敌人。两件同时穿戴，你将成为真正的自然之力。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_helmet_rcp",
+      "title": "头盔",
+      "text": "每件盔甲都是用幻核晶宝石围绕对应的铁制盔甲部件合成。",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "minecraft:iron_helmet",
+        "theabyss:incorythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:incorythe_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "minecraft:iron_chestplate",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem"
+      ],
+      "result": "theabyss:incorythe_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "minecraft:iron_leggings",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "",
+        "theabyss:incorythe_gem"
+      ],
+      "result": "theabyss:incorythe_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:incorythe_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:incorythe_gem",
+        "minecraft:iron_boots",
+        "theabyss:incorythe_gem",
+        "theabyss:incorythe_gem",
+        "",
+        "theabyss:incorythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:incorythe_armor_boots",
+      "count": 1
+    }
+  ]
+}

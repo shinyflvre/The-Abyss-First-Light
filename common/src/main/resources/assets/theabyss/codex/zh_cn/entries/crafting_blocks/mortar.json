@@ -1,0 +1,36 @@
+{
+  "name": "研钵",
+  "icon": "theabyss:mortar_and_pestle",
+  "category": "crafting_blocks",
+  "order": 0,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:mortar_and_pestle",
+      "title": "研钵",
+      "text": "研钵是一件顺手的厨房工具，用于将水晶等各种材料研磨、碾碎成细腻的粉末。只需把原料放进研钵，用杵把它们磨成散发香气的粉末即可。这件多用途工具非常适合制作各种用于配方和药剂的粉末与尘埃。"
+    },
+    {
+      "type": "block",
+      "block": "theabyss:mortar_and_pestle",
+      "title": "研钵"
+    },
+    {
+      "type": "crafting",
+      "title": "研钵",
+      "result": "theabyss:mortar_and_pestle",
+      "count": 1,
+      "grid": [
+        "",
+        "",
+        "minecraft:stick",
+        "theabyss:stone",
+        "minecraft:stick",
+        "theabyss:stone",
+        "",
+        "theabyss:stone",
+        ""
+      ]
+    }
+  ]
+}

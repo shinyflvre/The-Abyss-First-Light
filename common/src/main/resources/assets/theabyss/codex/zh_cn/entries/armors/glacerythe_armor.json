@@ -1,0 +1,92 @@
+{
+  "name": "寒冰晶盔甲",
+  "icon": "theabyss:glacerythe_armor_chestplate",
+  "category": "armors",
+  "order": 1,
+  "pages": [
+    {
+      "type": "item",
+      "item": "theabyss:glacerythe_armor_chestplate",
+      "title": "寒冰晶盔甲",
+      "text": "这套盔甲由冻结的寒冰晶宝石雕琢而成，专为探索深水的人打造。头盔提供 3 点护甲，胸甲 6 点，护腿 5 点，靴子 5 点，全套共 19 点护甲。每件另有 4.0 韧性和 30% 的击退抗性。"
+    },
+    {
+      "type": "text",
+      "title": "能力",
+      "text": "无所畏惧地潜入水中！戴着寒冰晶头盔时你将获得潮涌能量，在水下也能呼吸并看清四周。寒冰晶靴子赋予你海豚的恩惠，让你在水中轻松滑行。只要穿戴对应部件，这两种增益就会一直持续。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:glacerythe_helmet_rcp",
+      "title": "头盔",
+      "text": "寒冰晶宝石开采自寒冰晶矿石，分布在高度 24 至 42 之间。",
+      "grid": [
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:glacerythe_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:glacerythe_chestplate_rcp",
+      "title": "胸甲",
+      "grid": [
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem"
+      ],
+      "result": "theabyss:glacerythe_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:glacerythe_leggings_rcp",
+      "title": "护腿",
+      "grid": [
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem"
+      ],
+      "result": "theabyss:glacerythe_armor_leggings",
+      "count": 1
+    },
+    {
+      "type": "crafting",
+      "recipe": "theabyss:glacerythe_boots_rcp",
+      "title": "靴子",
+      "grid": [
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem",
+        "theabyss:glacerythe_gem",
+        "",
+        "theabyss:glacerythe_gem",
+        "",
+        "",
+        ""
+      ],
+      "result": "theabyss:glacerythe_armor_boots",
+      "count": 1
+    }
+  ]
+}
