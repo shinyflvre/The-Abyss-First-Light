@@ -62,13 +62,18 @@ public final class PossessionCameraFlight {
         startNanos = Util.getNanos();
         place(mc, mob, 0.0F, 1.0F);
         eye.setOldPosAndRot();
-        mc.setCameraEntity(eye);
+        PossessionClient.attachCamera(mc, eye);
     }
 
-    static void stop(Minecraft mc, Entity next) {
+    static void cancel() {
         eye = null;
         targetId = -1;
-        mc.setCameraEntity(next);
+    }
+
+    static void reset() {
+        cancel();
+        lastFreeEye = null;
+        flownTo = -1;
     }
 
     private static float progress() {
@@ -92,15 +97,20 @@ public final class PossessionCameraFlight {
         if (eye == null || mc.level == null || mc.player == null) {
             return;
         }
+        if (eye.level() != mc.level || mc.getCameraEntity() != eye) {
+            PossessionClient.resetCamera();
+            return;
+        }
         Entity mob = mc.level.getEntity(targetId);
-        if (mob == null || !mob.isAlive() || !PossessionData.of(mc.player).active()) {
-            stop(mc, mc.player);
+        if (mob == null || !mob.isAlive() || PossessionData.of(mc.player).mobId() != targetId) {
+            PossessionClient.releaseCamera(mc);
             return;
         }
         float t = progress();
         float partialTick = event.getPartialTick().getGameTimeDeltaPartialTick(true);
         if (t >= 1.0F || t > 0.5F && cameraPosition(mob, t, partialTick).distanceTo(mob.getEyePosition(partialTick)) < HEAD_RADIUS) {
-            stop(mc, mob);
+            cancel();
+            PossessionClient.attachCamera(mc, mob);
             return;
         }
         place(mc, mob, t, partialTick);

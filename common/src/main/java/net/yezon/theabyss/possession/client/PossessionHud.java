@@ -9,7 +9,6 @@ import net.yezon.theabyss.platform.event.EventBusSubscriber;
 import net.yezon.theabyss.platform.client.event.RenderFrameEvent;
 import net.yezon.theabyss.platform.client.event.RenderGuiEvent;
 import net.yezon.theabyss.TheabyssMod;
-import net.yezon.theabyss.possession.PossessionData;
 
 @EventBusSubscriber(modid = TheabyssMod.MODID, value = Dist.CLIENT)
 public final class PossessionHud {
@@ -25,7 +24,7 @@ public final class PossessionHud {
         if (mc.player == null || camera == null || camera == mc.player) {
             return;
         }
-        if (PossessionData.of(mc.player).active() || PossessionCameraFlight.flying()) {
+        if (PossessionClient.ownsCamera(camera)) {
             swappedOut = camera;
             mc.gameRenderer.mainCamera().setEntity(mc.player);
         }
@@ -44,7 +43,7 @@ public final class PossessionHud {
     private static void restore() {
         if (swappedOut != null) {
             Minecraft mc = Minecraft.getInstance();
-            if (mc.getCameraEntity() == mc.player) {
+            if (mc.getCameraEntity() == mc.player && PossessionClient.ownsCamera(swappedOut) && swappedOut.level() == mc.level) {
                 mc.gameRenderer.mainCamera().setEntity(swappedOut);
             }
             swappedOut = null;
